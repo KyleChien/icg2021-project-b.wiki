@@ -14,8 +14,8 @@
 
 ## Operation Control
 - We have enabled player to control the crane through:
-	- W: 
-	- S: 
+	- W: to move the jib upward
+	- S: to move the jib downward
 	- LeftArrow: to move the hook leftward
 	- RightArrow: to move the hook rightward
 	- UpArrow: to move the hook upward
